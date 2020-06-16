@@ -1,6 +1,0 @@
-
-***
-
-# UTube Design Documents
-
-***
