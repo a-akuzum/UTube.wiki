@@ -6,9 +6,14 @@
 
 | Column Name  |      Type      |  Details |
 |----------|:-------------:|------:|
-| ```username``` |  `left-aligned` | $1600 |
-| ```email``` |    centered   |   $12 |
-| ```password_digest``` | right-aligned |    $1 |
-| ```session_token``` |  left-aligned | $1600 |
-| ```created_at``` |    centered   |   $12 |
-| ```updated_at``` | right-aligned |    $1 |
+| `id` |  `integer` | _not null, primary key_ |
+| `username` |  `string` | _not null, indexed_ |
+| `email` |    `string`   |   _not null, indexed_ |
+| `password_digest` | `string` |    _not null_ |
+| `session_token`|  `string` | _not null, indexed, unique_ |
+| `created_at` |    `datetime`   |   _not null_ |
+| `updated_at` | `datetime` |    _not null_ |
+
+
+***
+
