@@ -4,7 +4,7 @@
 
 # UTube Design Documents
 
-***
-     
-[Schema](https://github.com/a-akuzum/UTube/wiki/Schema)
+***  
+### [UTube Live](https://github.com/a-akuzum/UTube)   
+* [Schema](https://github.com/a-akuzum/UTube/wiki/Schema)
         
