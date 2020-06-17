@@ -25,11 +25,11 @@
 | `id` |  `integer` | _not null, primary key_ |
 | `uploader_id` |  `integer` | _not null, indexed, foreign key_ |
 | `title` |    `string`   |   _not null, indexed_ |
-| `description` | `text` |    _not null_ |
+| `description` | `text` |     |
 | `created_at` |    `datetime`   |   _not null_ |
 | `updated_at` | `datetime` |    _not null_ |
 
-* index on `uploader_id`
+* index on `uploader_id`references `users`
 * index on `title`
 ***
 ## _comments_
@@ -44,8 +44,8 @@
 | `created_at` |    `datetime`   |   _not null_ |
 | `updated_at` | `datetime` |    _not null_ |
 
-* index on `author_id`
-* index on `commentable_type, commentable_id`
+* index on `author_id` references `users`
+* index on `[commentable_type, commentable_id]`,` polymorphic: true`, references `videos` or `comments` 
 ***
 ## _likes_
 
@@ -55,14 +55,14 @@
 | `liker_id` |  `integer` | _not null, indexed, foreign key_ |
 | `likable_id` |    `bigint`   |   _not null, indexed, foreign key_ |
 | `likable_type` | `string` |    _not null, indexed_ |
-| `liked`|  `boolean` | _default false_ |
+| `liked`|  `boolean` |  |
 | `created_at` |    `datetime`   |   _not null_ |
 | `updated_at` | `datetime` |    _not null_ |
 
-* index on `liker_id`
-* index on `likable_type, likable_id`
+* index on `liker_id` references `users`
+* index on `[likable_type, likable_id]`, `polymorphic: true`, references `videos` or `comments`
 ***
-## _subscriptions_
+## _subscriptions(bonus)_
 
 | Column Name  |      Type      |  Details |
 |----------|:-------------:|------:|
