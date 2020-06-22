@@ -26,3 +26,7 @@
 * `DELETE /api/videos/:video_id/likes/:id` -_delete video like_
 * `POST /api/videos/:video_id/comments/:comment_id/likes` -_video's comment like_
 * `DELETE /api/videos/:video_id/comments/:comment_id/likes/:id` -_delete video's comment like_
+
+## bonus: subscriptions
+* `POST / api/videos/:uploader_id/subscribe` -_new subscription_
+* `DELETE / api/videos/:uploader_id/subscribe/:id` -_remove subscription_
