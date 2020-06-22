@@ -15,3 +15,4 @@
 * Users are able to search for uploaded videos
 ## 7.User Profile
 * Users have a profile page to see their videos uploaded
+## Bonus: Subscriptions
