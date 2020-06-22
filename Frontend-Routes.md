@@ -4,6 +4,8 @@
      - `Nav-bar`
      - `Main Component`
 
+***
+
 ## Routes
 - `/`
    - `Splash`
