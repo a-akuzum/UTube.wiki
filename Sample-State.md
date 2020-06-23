@@ -65,7 +65,7 @@
     },
     errors: {
         login: ['Incorrect username/password combination'],
-        videoTitle: ['Video title cannot be blank']
+        videoError: ['Video title cannot be blank']
     },
     session: {  
         currentUserId: 1  
