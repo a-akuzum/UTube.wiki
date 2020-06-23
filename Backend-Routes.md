@@ -17,16 +17,16 @@
 * `PATCH /api/videos/:id` -_edit video_
 
 ## comments
-* `POST /api/videos/:video_id/comments` -_new comment_
-* `DELETE /api/videos/:video_id/comments/:id` -_delete comment_
-* `PATCH /api/videos/:video_id/comments/:id` -_edit comment_
+* `POST /api/comments` -_new comment_
+* `DELETE /api/comments/:id` -_delete comment_
+* `PATCH /api/comments/:id` -_edit comment_
 
 ## likes
-* `POST /api/videos/:video_id/likes` -_video like_
-* `DELETE /api/videos/:video_id/likes/:id` -_delete video like_
-* `POST /api/videos/:video_id/comments/:comment_id/likes` -_video's comment like_
-* `DELETE /api/videos/:video_id/comments/:comment_id/likes/:id` -_delete video's comment like_
+* `POST /api/likes` -_video like_
+* `DELETE /api/likes/:id` -_delete video like_
+* `POST / api/comments/:comment_id/likes `- _create comment like_
+* `DELETE / api/comments/:comment_id/likes/:id` - _delete comment like_
 
 ## bonus: subscriptions
-* `POST / api/videos/:uploader_id/subscribe` -_new subscription_
-* `DELETE / api/videos/:uploader_id/subscribe/:id` -_remove subscription_
+* `POST / api/subscribe` -_new subscription_
+* `DELETE / api/subscribe/:id` -_remove subscription_
