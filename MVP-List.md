@@ -1,5 +1,5 @@
-## 1. Hosting on Heroku
-## 2. User Account Creation and Authentication
+#### 1. Hosting on Heroku
+#### 2. User Account Creation and Authentication
 * Users able to login / logout and Sign Up
 * After login, upload videos, create comments, like comments/videos
 ## 3.Videos
