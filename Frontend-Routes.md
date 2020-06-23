@@ -13,15 +13,11 @@
    - `SessionForm`
 - `/signup`
    - `SessionForm`
-- `/users/:userId`
-   - `MainComponent`
-   - `VideoIndex`
-     - `VideoIndexItem`
-- `/videos/new`
-   - `VideoForm`
 - `/videos/:videoId`
    - `VideoShow`
    - `CommentIndex`
      - `CommentIndexItem`
-- `/comments/new`
-   - `CommentForm`
+- `/users/:userId`
+   - `MainComponent`
+   - `VideoIndex`
+     - `VideoIndexItem`
