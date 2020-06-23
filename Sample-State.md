@@ -49,14 +49,12 @@
                 likerId: 1,  
                 likeableId: 15,  
                 likeableType: 'Video',  
-                liked: false
             },  
             24: {  
                 id: 2,  
                 likerId: 2,  
                 likeableId: 20,  
                 likeableType: 'Comment',  
-                liked: true  
             }  
         }  
     },  
