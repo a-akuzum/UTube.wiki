@@ -2,12 +2,12 @@
 # **Database Schema**
 
 ***
-## _users_
+## users
 
 | Column Name  |      Type      |  Details |
 |----------|:-------------:|------:|
 | `id` |  `integer` | _not null, primary key_ |
-| `username` |  `string` | _not null, indexed_ |
+| `username` |  `string` | _not null, indexed, unique_ |
 | `email` |    `string`   |   _not null, indexed,unique_ |
 | `password_digest` | `string` |    _not null_ |
 | `session_token`|  `string` | _not null, indexed, unique_ |
@@ -18,7 +18,7 @@
 * index on `email`, `unique: true`
 * index on `session_token`, `unique: true`
 ***
-## _videos_
+## videos
 
 | Column Name  |      Type      |  Details |
 |----------|:-------------:|------:|
@@ -32,7 +32,7 @@
 * index on `uploader_id`references `users`
 * index on `title`
 ***
-## _comments_
+## comments
 
 | Column Name  |      Type      |  Details |
 |----------|:-------------:|------:|
@@ -47,7 +47,7 @@
 * index on `author_id` references `users`
 * index on `[commentable_type, commentable_id]`,` polymorphic: true`, references `videos` or `comments` 
 ***
-## _likes_
+## likes
 
 | Column Name  |      Type      |  Details |
 |----------|:-------------:|------:|
@@ -55,14 +55,13 @@
 | `liker_id` |  `integer` | _not null, indexed, foreign key_ |
 | `likable_id` |    `bigint`   |   _not null, indexed, foreign key_ |
 | `likable_type` | `string` |    _not null, indexed_ |
-| `liked`|  `boolean` |  |
 | `created_at` |    `datetime`   |   _not null_ |
 | `updated_at` | `datetime` |    _not null_ |
 
 * index on `liker_id` references `users`
 * index on `[likable_type, likable_id]`, `polymorphic: true`, references `videos` or `comments`
 ***
-## _subscriptions(bonus)_
+## subscriptions(bonus)
 
 | Column Name  |      Type      |  Details |
 |----------|:-------------:|------:|
