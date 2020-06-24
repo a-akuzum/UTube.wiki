@@ -17,6 +17,10 @@
    - `VideoShow`
    - `CommentIndex`
      - `CommentIndexItem`
+- `/search`
+   - `VideoShow`
+- `/upload`
+   - `VideoIndex`
 - `/users/:userId`
    - `MainComponent`
    - `VideoIndex`
