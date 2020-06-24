@@ -24,14 +24,10 @@
 ## likes
 * `POST /api/likes` -_video like_
 * `DELETE /api/likes/:id` -_delete video like_
-* `POST / api/likes `- _create comment like_
-* `DELETE / api/likes/:id` - _delete comment like_
 
 ## dislikes
 * `POST /api/dislikes` -_video like_
 * `DELETE /api/dislikes/:id` -_delete video like_
-* `POST / api/dislikes `- _create comment like_
-* `DELETE / api/dislikes/:id` - _delete comment like_
 
 ## bonus: subscriptions
 * `POST / api/subscribe` -_new subscription_
