@@ -13,6 +13,7 @@
 * Logged in users are able to like or dislike comments/videos
 #### 6.Search Video (2 days)
 * Users are able to search for uploaded videos
-#### 7.User Profile (2 days)
+#### 7. Production README (0.5 day)
+#### 8.User Profile (2 days)
 * Users have a profile page to see their videos uploaded
 #### Bonus: Subscriptions
