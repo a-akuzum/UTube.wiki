@@ -17,7 +17,7 @@
    - `VideoShow`
    - `CommentIndex`
      - `CommentIndexItem`
-- `/search`
+- `/videos/search`
    - `VideoShow`
 - `/upload`
    - `VideoIndex`
