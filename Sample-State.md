@@ -18,13 +18,15 @@
                 id: 11,  
                 uploaderId: 1,  
                 title: 'How to become a millionaire',  
-                description: 'Video about the ways become rich'  
+                description: 'Video about the ways become rich',
+                video_url: "https://www.youtube.com/somevideo1"
             },  
             15: {  
                 id: 15,  
                 uploaderId: 2,  
                 title: 'My v-log in Istanbul',  
-                description: 'One day in greatest city'  
+                description: 'One day in greatest city',
+                video_url: "https://www.youtube.com/somevideo2" 
             }  
         },  
         comments: {  
