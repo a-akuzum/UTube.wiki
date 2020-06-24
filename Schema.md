@@ -61,6 +61,21 @@
 * index on `liker_id` references `users`
 * index on `[likable_type, likable_id]`, `polymorphic: true`, references `videos` or `comments`
 ***
+
+## dislikes
+
+| Column Name  |      Type      |  Details |
+|----------|:-------------:|------:|
+| `id` |  `integer` | _not null, primary key_ |
+| `disliker_id` |  `integer` | _not null, indexed, foreign key_ |
+| `dislikable_id` |    `bigint`   |   _not null, indexed, foreign key_ |
+| `dislikable_type` | `string` |    _not null, indexed_ |
+| `created_at` |    `datetime`   |   _not null_ |
+| `updated_at` | `datetime` |    _not null_ |
+
+* index on `disliker_id` references `users`
+* index on `[dislikable_type, dislikable_id]`, `polymorphic: true`, references `videos` or `comments`
+***
 ## subscriptions(bonus)
 
 | Column Name  |      Type      |  Details |
